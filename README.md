@@ -1,5 +1,5 @@
 # Stable Diffusion web UI
-A web interface for Stable Diffusion, implemented using Gradio librar
+A web interface for Stable Diffusion, implemented using Gradio libraro
 
 ![](screenshot.png)
 
